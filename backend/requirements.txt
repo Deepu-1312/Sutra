@@ -1,0 +1,21 @@
+# SUTRA Backend Dependencies
+fastapi>=0.111.0
+uvicorn[standard]>=0.30.0
+pydantic>=2.7.0
+PyJWT>=2.8.0
+duckdb>=1.0.0
+numpy>=1.26.0
+pandas>=2.2.0
+openpyxl>=3.1.0
+geopandas>=0.14.0
+libpysal>=4.9.0
+esda>=2.5.0
+h3>=3.7.0
+shapely>=2.0.0
+pyproj>=3.6.0
+scikit-learn>=1.4.0
+shap>=0.45.0
+networkx>=3.2.0
+python-louvain>=0.16
+pymannkendall>=1.4.0
+python-multipart>=0.0.9
