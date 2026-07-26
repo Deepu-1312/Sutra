@@ -1,7 +1,7 @@
 import axios from 'axios';
 
 const api = axios.create({
-  baseURL: '/api',
+  baseURL: 'https://sutra-backend-50044365469.development.catalystappsail.in',
   headers: { 'Content-Type': 'application/json' },
 });
 
